@@ -1,1 +1,1 @@
-# Firmicutes e bacteriodetes: o microbioma intestinal da obesidade equina
+# Firmicutes e bacteroidetes: o microbioma intestinal da obesidade equina
